@@ -1,5 +1,5 @@
 content
 
-```
+```python
 import numpy
 ```
